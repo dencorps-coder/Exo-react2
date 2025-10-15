@@ -1,0 +1,116 @@
+/* Layout principal */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Conteneur de cartes */
+.cartes-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+/* Carte individuelle */
+.carte {
+  border: 2px solid #ddd;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background-color: #f9f9f9;
+  min-width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Conteneur de forme */
+.forme-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Carré */
+.carre {
+  border: 3px solid;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.carre-orange { border-color: #ff9800; }
+.carre-rouge { border-color: #f44336; }
+.carre-vert { border-color: #4caf50; }
+.carre-bleu { border-color: #2196f3; }
+
+/* Cercle */
+.cercle {
+  border: 3px solid;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.cercle-orange { border-color: #ff9800; }
+.cercle-rouge { border-color: #f44336; }
+.cercle-vert { border-color: #4caf50; }
+.cercle-bleu { border-color: #2196f3; }
+
+/* Triangle */
+.triangle {
+  width: 0;
+  height: 0;
+  border-left: 50px solid transparent;
+  border-right: 50px solid transparent;
+  border-bottom: 100px solid;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 10px;
+}
+
+.triangle-orange { border-bottom-color: #ff9800; }
+.triangle-rouge { border-bottom-color: #f44336; }
+.triangle-vert { border-bottom-color: #4caf50; }
+.triangle-bleu { border-bottom-color: #2196f3; }
+
+/* Formes intérieures */
+.forme-interieure {
+  position: absolute;
+}
+
+.forme-interieure.carre {
+  width: 30px;
+  height: 30px;
+  border: 2px solid;
+}
+
+.forme-interieure.cercle {
+  width: 30px;
+  height: 30px;
+  border: 2px solid;
+  border-radius: 50%;
+}
+
+.forme-interieure.triangle {
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 25px solid;
+  border-top: none;
+}
+
+.forme-interieure.orange { border-color: #ff9800; }
+.forme-interieure.rouge { border-color: #f44336; }
+.forme-interieure.vert { border-color: #4caf50; }
+.forme-interieure.bleu { border-color: #2196f3; }
